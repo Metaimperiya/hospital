@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>metaimperiya | HOSPITAL - Medical Infrastructure & Clinical Assets</title>
+    <meta name="description" content="Metaimperiya Hospital: Профессиональное медицинское оборудование, интерьеры клиник и стерильные ассеты для Sims 4 и 3D визуализации.">
+    <meta name="keywords" content="metaimperiya, hospital mods, sims 4 medical, больница cc, медицинское оборудование 3d, операционная ассеты, клиника декор, медицинские моды">
+    <meta name="author" content="metaimperiya">
+
+    <style>
+        :root { --med-blue: #0984e3; --med-light: #e1f5fe; --bg: #050505; --panel: #0f1115; --border: #1e272e; }
+        body { background: var(--bg); color: #7f8c8d; font-family: 'Inter', sans-serif; margin: 0; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+
+        header { padding: 90px 0; border-bottom: 5px solid var(--med-blue); background: linear-gradient(to right, #001a2c, #000); position: relative; }
+        header::after { content: "HOSPITAL UNIT"; position: absolute; top: 20px; right: 40px; font-size: 14px; color: var(--med-blue); letter-spacing: 5px; font-weight: 900; opacity: 0.5; }
+        
+        h1 { font-size: clamp(35px, 10vw, 110px); margin: 0; color: #fff; text-transform: uppercase; font-weight: 900; letter-spacing: -2px; line-height: 0.85; }
+        .dept-tag { display: inline-block; background: var(--med-blue); color: #fff; padding: 5px 25px; margin-top: 20px; font-weight: 900; font-size: 12px; text-transform: uppercase; letter-spacing: 2px; }
+
+        .intro { padding: 70px 0; border-bottom: 1px solid var(--border); }
+        .intro h2 { color: #fff; text-transform: uppercase; font-size: 28px; margin-bottom: 25px; border-left: 4px solid var(--med-blue); padding-left: 20px; }
+        .intro p { font-size: 19px; color: #5a6364; max-width: 950px; }
+
+        .hospital-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; padding: 80px 0; }
+        .hosp-card { background: var(--panel); border: 1px solid var(--border); padding: 50px; transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); position: relative; }
+        .hosp-card:hover { border-color: var(--med-blue); background: #111a24; transform: scale(1.02); }
+        .hosp-card h3 { color: #fff; font-size: 22px; margin-top: 0; text-transform: uppercase; border-bottom: 1px solid #2d3436; padding-bottom: 20px; letter-spacing: 1px; }
+        
+        .asset-list { list-style: none; padding: 0; margin-top: 30px; font-size: 14px; color: #4b5455; }
+        .asset-list li { margin-bottom: 15px; padding-left: 25px; position: relative; }
+        .asset-list li::before { content: "✚"; position: absolute; left: 0; color: var(--med-blue); font-size: 12px; }
+
+        .seo-footer { background: #020202; padding: 110px 0; border-top: 1px solid #111; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 60px; }
+        .info-grid h4 { color: #fff; text-transform: uppercase; margin-bottom: 30px; font-size: 15px; letter-spacing: 2px; border-bottom: 2px solid var(--med-blue); display: inline-block; padding-bottom: 5px; }
+        .info-grid p { font-size: 13px; color: #333; text-align: justify; line-height: 2; }
+
+        footer { padding: 60px; text-align: center; color: #1a1a1a; font-size: 10px; text-transform: uppercase; letter-spacing: 12px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>HOSPITAL</h1>
+            <div class="dept-tag">MEDICAL SECTOR // SECTOR_H-01</div>
+        </header>
+
+        <section class="intro">
+            <h2>Технологии спасения в цифровом мире</h2>
+            <p>
+                Раздел <strong>Hospital</strong> в Мегамолле metaimperiya — это комплексная база медицинских активов для создания полномасштабных лечебных учреждений. От приемных покоев до высокотехнологичных операционных. Мы предлагаем инструменты, которые позволяют визуализировать самые сложные медицинские сценарии с абсолютной технической достоверностью.
+            </p>
+        </section>
+
+        <main class="hospital-grid">
+            <div class="hosp-card">
+                <h3>Surgical & ER</h3>
+                <ul class="asset-list">
+                    <li>Операционные столы и хирургическое освещение</li>
+                    <li>Аппараты ИВЛ и системы мониторинга пациента</li>
+                    <li>Медицинские консоли и инструменты хирурга</li>
+                </ul>
+            </div>
+            <div class="hosp-card">
+                <h3>Clinical Interior</h3>
+                <ul class="asset-list">
+                    <li>Специализированные больничные койки</li>
+                    <li>Модульные перегородки для палат</li>
+                    <li>Системы вызова персонала и навигация</li>
+                </ul>
+            </div>
+            <div class="hosp-card">
+                <h3>Diagnostics</h3>
+                <ul class="asset-list">
+                    <li>Аппараты МРТ, КТ и рентген-установки</li>
+                    <li>Лабораторные анализаторы и микроскопы</li>
+                    <li>Компьютерные терминалы для врачей</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <section class="seo-footer">
+        <div class="container">
+            <div class="info-grid">
+                <div class="col">
+                    <h4>Стерильная Точность 2026</h4>
+                    <p>Отдел <strong>Hospital</strong> уделяет первостепенное внимание материалам. Мы используем шейдеры, имитирующие антисептические поверхности, полированный металл и медицинское стекло, что критично для профессиональных рендеров в Blender и создания атмосферного контента в Sims 4.</p>
+                </div>
+                <div class="col">
+                    <h4>Реализм для Видеопродакшна</h4>
+                    <p>Создавайте убедительные медицинские драмы или научно-популярные ролики. База <strong>metaimperiya</strong> предоставляет ассеты, которые выдержат любые крупные планы в ваших видео для YouTube и TikTok, подчеркивая профессионализм каждой сцены.</p>
+                </div>
+                <div class="col">
+                    <h4>Системная Оптимизация</h4>
+                    <p>Все объекты медицинского сектора оптимизированы для масштабных сцен. Вы можете строить многоэтажные госпитальные комплексы из нашей базы в 10,000 файлов, сохраняя высокую скорость работы системы и безупречное качество визуализации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        metaimperiya © 2026 | HOSPITAL UNIT | PRECISION IN CARE
+    </footer>
+
+</body>
+</html>
